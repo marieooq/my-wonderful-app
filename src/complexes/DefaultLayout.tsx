@@ -21,7 +21,7 @@ const Header: React.FC = () => {
   return (
     <HeaderOuter>
       <div className="ui-container">
-        <Link to={`${process.env.PUBLIC_URL}/`}>My Wonderful App</Link>
+        <Link to="/">My Wonderful App</Link>
       </div>
     </HeaderOuter>
   );
