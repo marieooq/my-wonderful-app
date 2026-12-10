@@ -12,7 +12,7 @@ const MainImageOuter = styled.div`
 `;
 
 const MainImage: React.FC = () => {
-  const src = `${process.env.PUBLIC_URL}/profile_marie.jpg`;
+  const src = `${import.meta.env.BASE_URL}profile_marie.jpg`;
   return (
     <MainImageOuter className="MainImage">
       <img src={src} alt="" />
